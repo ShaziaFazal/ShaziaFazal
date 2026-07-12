@@ -1,4 +1,4 @@
-# 💫 About Me:
+#👋 Hi, I'm Shazia! I'm a Full Stack Developer passionate about building fast, responsive, and user-friendly web applications. I love learning new technologies and solving real-world problems through code.
 ## 👋 About Me<br><br>🔭 I’m currently working on building scalable web applications using **Next.js, React, TypeScript, and Tailwind CSS**<br><br>⚡ Fun fact: **I enjoy turning complex UI designs into clean, reusable, and high-performance applications.**
 
 
