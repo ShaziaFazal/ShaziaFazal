@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 👋 About Me<br><br>🔭 I’m currently working on building scalable web applications using **Next.js, React, TypeScript, and Tailwind CSS**<br><br>👯 I’m looking to collaborate on **Open Source, SaaS products, AI-powered web applications, and modern frontend projects**<br><br>🤝 I’m looking for help with **advanced system design, AI integration in web apps, and contributing to large open-source projects**<br><br>🌱 I’m currently learning **AI integration, advanced React patterns, scalable application architecture, and cloud technologies**<br><br>💬 Ask me about **React.js, Next.js, TypeScript, SvelteKit, Vue.js, Tailwind CSS, Node.js, GraphQL, REST APIs, and frontend architecture**<br><br>⚡ Fun fact: **I enjoy turning complex UI designs into clean, reusable, and high-performance applications.**
+## 👋 About Me<br><br>🔭 I’m currently working on building scalable web applications using **Next.js, React, TypeScript, and Tailwind CSS**<br><br>⚡ Fun fact: **I enjoy turning complex UI designs into clean, reusable, and high-performance applications.**
 
 
 ## 🌐 Socials:
